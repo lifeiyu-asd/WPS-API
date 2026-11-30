@@ -1,0 +1,18 @@
+# 本地凭据；保留空值配置模板。
+.env
+.env.*
+!.env.example
+
+# Python 运行缓存及虚拟环境。
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地编辑器与临时文件。
+.vscode/
+.idea/
+.cache/
+.workbuddy/
+.DS_Store
+Thumbs.db
